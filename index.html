@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basquete - Campeonatos, Jogadores e Times</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #0f172a;
+            color: #f1f5f9;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1e293b;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #f97316;
+        }
+
+        nav {
+            background-color: #334155;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f97316;
+        }
+
+        section {
+            padding: 30px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #f97316;
+            border-bottom: 2px solid #f97316;
+            padding-bottom: 5px;
+        }
+
+        .card {
+            background-color: #1e293b;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        }
+
+        .card img {
+            width: 100%;
+            max-width: 250px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .team-logo {
+            width: 120px;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-color: #1e293b;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        .team-history {
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🏀 Mundo do Basquete</h1>
+    <p>Campeonatos, jogadores e grandes times</p>
+</header>
+
+<nav>
+    <a href="#campeonatos">Campeonatos</a>
+    <a href="#posicoes">Posições</a>
+    <a href="#times">Times</a>
+</nav>
+
+<section id="campeonatos">
+    <h2>Principais Campeonatos</h2>
+
+    <div class="card">
+        <h3>NBA (National Basketball Association)</h3>
+        <p>A liga mais famosa do mundo, com os melhores jogadores e equipes dos Estados Unidos.</p>
+    </div>
+
+    <div class="card">
+        <h3>EuroLeague</h3>
+        <p>Principal competição de clubes da Europa, reunindo grandes times do continente.</p>
+    </div>
+
+    <div class="card">
+        <h3>NBB (Novo Basquete Brasil)</h3>
+        <p>Principal liga brasileira de basquete profissional.</p>
+    </div>
+
+    <div class="card">
+        <h3>Copa do Mundo de Basquete</h3>
+        <p>Torneio internacional entre seleções organizado pela FIBA.</p>
+    </div>
+</section>
+
+<section id="posicoes">
+    <h2>Posições e Melhores Jogadores</h2>
+
+    <div class="card">
+        <h3>Armador (Point Guard)</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Stephen_Curry_2016.jpg" alt="Stephen Curry">
+        <p>Responsável por organizar o jogo e distribuir as jogadas.</p>
+        <p><strong>Destaque:</strong> Stephen Curry</p>
+    </div>
+
+    <div class="card">
+        <h3>Ala-Armador (Shooting Guard)</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/Kobe_Bryant_2015.jpg" alt="Kobe Bryant">
+        <p>Focado em pontuar, especialmente em arremessos de média e longa distância.</p>
+        <p><strong>Destaque:</strong> Kobe Bryant</p>
+    </div>
+
+    <div class="card">
+        <h3>Ala (Small Forward)</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e5/LeBron_James_2019.jpg" alt="LeBron James">
+        <p>Jogador versátil, importante tanto no ataque quanto na defesa.</p>
+        <p><strong>Destaque:</strong> LeBron James</p>
+    </div>
+
+    <div class="card">
+        <h3>Ala-Pivô (Power Forward)</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Giannis_Antetokounmpo_2017.jpg" alt="Giannis Antetokounmpo">
+        <p>Jogador forte fisicamente, ótimo no garrafão.</p>
+        <p><strong>Destaque:</strong> Giannis Antetokounmpo</p>
+    </div>
+
+    <div class="card">
+        <h3>Pivô (Center)</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Shaquille_O%27Neal_%28cropped%29.jpg" alt="Shaquille O'Neal">
+        <p>Geralmente o jogador mais alto, domina o garrafão e protege a cesta.</p>
+        <p><strong>Destaque:</strong> Shaquille O'Neal</p>
+    </div>
+</section>
+
+<section id="times">
+    <h2>Melhores Times da História</h2>
+
+    <div class="card">
+        <h3>Chicago Bulls</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Chicago_Bulls_logo.svg" alt="Logo Chicago Bulls" class="team-logo">
+        <p><strong>História:</strong> Dominantes nos anos 90, conquistaram seis títulos da NBA, todos com Michael Jordan no comando.</p>
+    </div>
+
+    <div class="card">
+        <h3>Los Angeles Lakers</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/42/Los_Angeles_Lakers_logo.svg" alt="Logo Los Angeles Lakers" class="team-logo">
+        <p><strong>História:</strong> Uma das franquias mais vitoriosas da NBA, com 17 títulos no total, liderados por nomes como Kobe Bryant e Magic Johnson.</p>
+    </div>
+
+    <div class="card">
+        <h3>Boston Celtics</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Boston_Celtics_logo.svg" alt="Logo Boston Celtics" class="team-logo">
+        <p><strong>História:</strong> Junto aos Lakers, é o time com mais títulos da NBA, com um legado de grandes jogadores, incluindo Bill Russell e Larry Bird.</p>
+    </div>
+
+    <div class="card">
+        <h3>Golden State Warriors</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Golden_State_Warriors_logo_2019.svg" alt="Logo Golden State Warriors" class="team-logo">
+        <p><strong>História:</strong> Conhecidos pelo jogo de arremessos de três pontos, os Warriors se destacaram com Stephen Curry e Klay Thompson, conquistando vários títulos recentes.</p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 - Página sobre Basquete todos direitos sobre:Isaque bucoski de oliveira</p>
+</footer>
+
+</body>
+</html>
